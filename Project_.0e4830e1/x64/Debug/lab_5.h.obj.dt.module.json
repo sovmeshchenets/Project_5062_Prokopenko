@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Project_.0e4830e1\\x64\\Debug\\lab_5.h.obj.dt.obj",
+            "outputs": [
+                "Project_.0e4830e1\\x64\\Debug\\lab_5.h.obj.dt.module.json",
+                "Project_.0e4830e1\\x64\\Debug\\lab_5.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

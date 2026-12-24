@@ -1,0 +1,43 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.52.37032.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/proko/source/repos/project_5062_prokopenko/lab_9.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "169a10a930f7d080bd0188710e2569a2e80a0b2a2254c11e2cd40b589eb5b12a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/proko/source/repos/project_5062_prokopenko/lab_9.h"
+          },
+          "hashes": {
+            "sha-256": "6316ea9c07ab79149bf2b3ba6c5a1fd16409d5f2295ec961fe8f27d733d69cf2"
+          }
+        }
+      ]
+    }
+  ]
+}
